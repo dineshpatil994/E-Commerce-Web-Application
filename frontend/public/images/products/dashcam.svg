@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+    <defs>
+      <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#1c1917"/>
+        <stop offset="100%" stop-color="#292524"/>
+      </linearGradient>
+      <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#ef4444" stop-opacity="0.15"/>
+        <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
+      </linearGradient>
+      <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+        <circle cx="2" cy="2" r="1" fill="#ef4444" fill-opacity="0.1"/>
+      </pattern>
+    </defs>
+
+    <!-- Background card -->
+    <rect width="500" height="500" rx="24" fill="url(#bgGrad)"/>
+    <rect width="500" height="500" rx="24" fill="url(#grid)"/>
+
+    <!-- Glow Circle behind Icon -->
+    <circle cx="250" cy="220" r="120" fill="url(#glowGrad)"/>
+    <circle cx="250" cy="220" r="90" fill="none" stroke="#ef4444" stroke-opacity="0.15" stroke-width="2" stroke-dasharray="8 6"/>
+
+    <!-- Large Category Icon -->
+    <g transform="translate(190, 160) scale(5)" color="#ef4444">
+      <path d="M18.9 6c-.3-.9-1.2-1.5-2.2-1.5H7.3c-1 0-1.9.6-2.2 1.5L3 12v7a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1h12v1a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-7l-2.1-6zM6.5 15a1.5 1.5 0 1 1 1.5-1.5A1.5 1.5 0 0 1 6.5 15zm11 0a1.5 1.5 0 1 1 1.5-1.5 1.5 1.5 0 0 1-1.5 1.5zM5.3 11l1.6-4.9c.1-.3.4-.6.8-.6h8.6c.4 0 .7.3.8.6l1.6 4.9H5.3z" fill="currentColor"/>
+    </g>
+
+    <!-- Decorative Corner Badges -->
+    <rect x="360" y="30" width="110" height="30" rx="15" fill="#ffffff" fill-opacity="0.08"/>
+    <text x="415" y="50" font-family="'Outfit', 'Inter', sans-serif" font-size="11" font-weight="600" fill="#ef4444" text-anchor="middle" letter-spacing="1">
+      AUTOMOTIVE
+    </text>
+
+    <!-- Product details text -->
+    <text x="40" y="390" font-family="'Outfit', 'Inter', sans-serif" font-size="14" font-weight="600" fill="#ef4444" letter-spacing="2">
+      GUARDPRO
+    </text>
+    <text x="40" y="425" font-family="'Outfit', 'Inter', sans-serif" font-size="28" font-weight="700" fill="#ffffff">
+      GuardPro Dash Camera
+    </text>
+    
+    <!-- Watermark brand logo -->
+    <text x="460" y="460" font-family="'Outfit', 'Inter', sans-serif" font-size="12" font-weight="800" fill="#ffffff" fill-opacity="0.15" text-anchor="end" letter-spacing="1.5">
+      AURA STORE
+    </text>
+  </svg>
